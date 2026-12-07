@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        EC2_IP = "54.92.204.225"
+        EC2_IP = "172.31.19.83"
     }
 
     stages {
