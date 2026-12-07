@@ -10,14 +10,14 @@ pipeline {
         stage('clone backend repo') {
             steps {
                 git branch: 'main',
-                    credentialsId: 'github-credentials',
-                    url:'https://github.com/akshayshetty709/abc-backend.git'
+                    //credentialsId: 'github-credentials',
+                    url:'https://github.com/Prasanth10088/abc-backend.git'
             }
         }
 
         stage('install & build') {
     steps {
-        sshagent(credentials: ['ec2_key']) {
+        sshagent(credentials: ['github-ssh']) {
 
             // Step 1: Copy cloned repo to EC2
             sh '''
