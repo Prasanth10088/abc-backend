@@ -17,7 +17,7 @@ pipeline {
 
         stage('install & build') {
     steps {
-        sshagent(credentials: ['github-ssh']) {
+        sshagent(credentials: ['ssh-privatekey']) {
 
             // Step 1: Copy cloned repo to EC2
             sh '''
